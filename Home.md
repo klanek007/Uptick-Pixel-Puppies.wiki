@@ -2,10 +2,11 @@ Welcome to the Uptick-Pixel-Puppies wiki!
 
 Milestones :
 
-    - getting at least 500 interested people on twitter
-    - implementation of the project on the NFT exchanges - here we are
-    - launching a direct minting site 
-    - achievement of funds from the minting side for the creation of jobs (discord moderator, twitter moderator, community manager on doscord and many others...)
-    - creation of currencies which will be suitable for NFT stake 
-    - creation of a page to receive funds from NFT staking
-
+1. project implementation on first exchanges - done, april  (opensea.io, upticknft.com)
+2. Community development and maintenance:
+- Twitter: 500 fallow - done, april; 2000 fallow - by 25.04, 10000 fallow - by 20.05
+- Medium, Reddit, Discord, Telegram - creation and first articles until 19.04, further development
+3. launching a website for direct minting - by 09.05
+4. create a token which will be the reward for stake NFT - by 16.05
+5. token listing on leading exchanges and statistical portals (coingecko, coinmarketcap) - until 15.06 
+6. continuous promotion and implementation of optimization in accordance with the expectations of the community
